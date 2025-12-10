@@ -14,9 +14,9 @@ This repository contains the complete materials for the assignment “SVM Kernel
 
 The dataset used is a synthetic two-class dataset generated with the make-moons function. A total of 1,000 samples were created with added noise to ensure nonlinear separability.
 
-Training samples: 700
-Test samples: 300
-Number of features: 2
+Training samples: 700,
+Test samples: 300,
+Number of features: 2,
 Number of classes: 2
 
 This dataset is ideal for kernel comparison because its curved shape cannot be separated with a straight line, highlighting the limitations of a linear kernel and the strengths of nonlinear ones.
