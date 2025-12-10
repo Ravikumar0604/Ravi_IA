@@ -27,7 +27,7 @@ The project requires Python and standard machine-learning libraries such as NumP
 
 ## 4. How to Run the Notebook
 
-Open the file named svm_kernel_comparison.ipynb and run all cells from top to bottom.
+Open the file named Ravi_IA.ipynb and run all cells from top to bottom.
 Running the notebook will:
 
 • Generate the dataset
@@ -42,7 +42,7 @@ All figures used in the report can be reproduced within the notebook.
 ## 5. Repository Structure
 
 Ravi_IA.ipynb — main notebook
-tutorial.pdf — full written tutorial
+ravi_ml.pdf — full written tutorial
 figures/ — folder containing all exported images
 README.md — project documentation
 LICENSE — recommended MIT license
